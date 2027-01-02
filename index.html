@@ -191,7 +191,7 @@ function gtag_report_conversion(url) {
   <header class="h-12 border-b border-[#e0e0e0] px-8 flex items-center justify-between text-sm bg-white sticky top-0 z-40" data-name="header masthead">
     <div class="flex items-center space-x-6 min-w-0 flex-1 sm:flex-initial" data-name="navigation left section">
       <a class="flex items-center space-x-1 pr-2 sm:pr-4 sm:border-r border-[#e0e0e0] h-12 min-w-0" href="#top" aria-label="BooterLabs home" data-name="brand logo link">
-        <img src="assets/BOOTERLABS_Anime_Flame_Logo.webp" alt="BooterLabs" class="shrink-0 sm:shrink h-auto w-[82vw] max-w-[340px] sm:w-auto sm:max-w-full sm:h-36 lg:h-48 xl:h-52 object-contain select-none translate-y-9 sm:translate-y-5 lg:translate-y-7 xl:translate-y-8" data-name="brand wordmark"/>
+        <img src="assets/Booter Dog Silhouette Wordmark.webp" alt="BooterLabs" class="h-auto max-h-10 sm:h-9 lg:h-10 w-auto max-w-full object-contain select-none" data-name="brand wordmark"/>
       </a>
       <nav class="flex items-center space-x-6 text-xs tracking-wider shrink-0" aria-label="Primary navigation" data-name="main navigation menu">
         <a class="flex items-center space-x-1 hover:text-[var(--ibm-blue)] transition-colors" href="#services"><span>Services</span><i class="w-3.5 h-3.5 text-gray-500" data-lucide="chevron-down" aria-hidden="true"></i></a>
@@ -233,14 +233,18 @@ function gtag_report_conversion(url) {
   </header>
 
   <!-- 2. HERO LEADSPACE -->
-  <section id="top" class="pt-14 lg:pt-16 xl:pt-[72px] pb-16 px-8 relative" data-name="hero leadspace section">
-    <div class="grid grid-cols-12 gap-6 items-start" data-name="hero content grid">
+  <section id="top" class="pt-12 pb-16 px-8 relative overflow-hidden" data-name="hero leadspace section">
+    <img src="assets/img/bottom_shape.svg" alt="" aria-hidden="true" class="hidden min-[901px]:block pointer-events-none select-none absolute bottom-0 left-0 w-full h-[500px] lg:h-[560px] xl:h-[625px] object-cover object-top z-0"/>
+    <div aria-hidden="true" class="min-[901px]:hidden pointer-events-none select-none absolute top-0 right-0 w-[240px] h-[640px] sm:w-[300px] sm:h-[680px] md:w-[360px] md:h-[720px] z-0">
+      <img src="assets/img/bottom_shape.svg" alt="" style="transform: translate(-50%, -50%) rotate(-90deg) scaleX(-1);" class="absolute top-1/2 left-1/2 w-[640px] h-[240px] sm:w-[680px] sm:h-[300px] md:w-[720px] md:h-[360px] max-w-none object-cover object-bottom"/>
+    </div>
+    <div class="grid grid-cols-12 gap-6 items-start relative z-10" data-name="hero content grid">
       <div class="col-span-4 pr-4 pt-2" data-name="hero copy column">
         <h1 class="text-[52px] leading-[1.1] font-light text-[#0f62fe] tracking-tight mb-16" data-name="hero headline text">Custom software built to scale</h1>
         <p style="font-size: 1.5rem;" class="text-[#161616] leading-relaxed mb-10 max-w-sm" data-name="hero description text">Full-stack web apps, mobile apps, AI integrations and cloud infrastructure. From concept to production — engineered, tested and shipped fast.</p>
         <div class="space-y-3 max-w-sm" data-name="cta button group">
           <a style="font-size: 1.2rem;" class="flex items-center justify-between w-full bg-[#0f62fe] hover:bg-[#0043ce] text-white font-normal px-4 py-3.5 transition-colors" href="mailto:booterlabs@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20BooterLabs" onclick="return gtag_report_conversion('mailto:booterlabs@gmail.com?subject=Project%20Inquiry%20%E2%80%94%20BooterLabs');"><span>Start your project</span><i class="w-4 h-4" data-lucide="arrow-right" aria-hidden="true"></i></a>
-          <a style="font-size: 1.2rem;" class="flex items-center justify-between w-full border border-[#0f62fe] text-[#0f62fe] hover:bg-[#f4f4f4] font-normal px-4 py-3.5 transition-colors" href="#work"><span>See our portfolio</span><i class="w-4 h-4" data-lucide="arrow-right" aria-hidden="true"></i></a>
+          <a style="font-size: 1.2rem;" class="flex items-center justify-between w-full border border-[#0f62fe] bg-white/90 text-[#0f62fe] hover:bg-[#f4f4f4] font-normal px-4 py-3.5 transition-colors" href="#work"><span>See our portfolio</span><i class="w-4 h-4" data-lucide="arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
       <div class="col-span-5 relative" data-name="hero media container">
@@ -311,7 +315,7 @@ function gtag_report_conversion(url) {
   </section>
 
   <!-- 3. RECOMMENDED FOR YOU -->
-  <section class="px-8 pb-16" data-name="recommended for you section">
+  <section class="px-8 pb-10 lg:pb-12 relative z-10" data-name="recommended for you section">
     <h2 class="font-light text-[44px] text-[#161616] mb-4">Popular services</h2>
     <div class="grid grid-cols-4 gap-4" style="align-items:stretch" data-name="recommendation card grid">
       <a class="border border-[#e0e0e0] bg-white hover:border-[#0f62fe] transition-colors group cursor-pointer flex flex-row items-start p-4 gap-3 h-full" href="#services">
@@ -358,12 +362,17 @@ function gtag_report_conversion(url) {
   </section>
 
   <!-- 4. TOP SERVICES / TECHNOLOGY -->
-  <section id="services" class="px-8 pb-20 pt-16" data-name="technology products section">
-    <div class="grid grid-cols-12 gap-8 mb-12" data-name="section header container">
-      <div class="col-span-6" data-name="header title column"><h2 class="text-[44px] font-light leading-tight tracking-tight text-[#161616]">Everything we build</h2></div>
-      <div class="col-span-6 pt-2" data-name="header description column"><p class="text-[1.2rem] text-[#161616] leading-relaxed">End-to-end software development for startups and enterprises. <a class="text-[#0f62fe] underline" href="#work">Explore our recent work</a> across fintech, healthcare, e-commerce, logistics and AI-first products.</p></div>
+  <section id="services" class="px-8 pb-20 relative z-0" data-name="technology products section">
+    <div class="relative pt-20 lg:pt-24 pb-12">
+      <div class="pointer-events-none select-none absolute bottom-2 md:bottom-4 inset-x-[-2rem] max-[560px]:inset-x-[-1rem] z-0">
+        <img src="assets/img/bottom_shape.svg" alt="" aria-hidden="true" class="w-full h-auto block -scale-x-100"/>
+      </div>
+      <div class="grid grid-cols-12 gap-8 relative z-10" data-name="section header container">
+        <div class="col-span-6" data-name="header title column"><h2 class="text-[44px] font-light leading-tight tracking-tight text-[#161616] md:text-white">Everything we build</h2></div>
+        <div class="col-span-6 pt-2" data-name="header description column"><p class="text-[1.2rem] text-[#161616] leading-relaxed">End-to-end software development for startups and enterprises. <a class="text-[#0f62fe] underline" href="#work">Explore our recent work</a> across fintech, healthcare, e-commerce, logistics and AI-first products.</p></div>
+      </div>
     </div>
-    <div class="grid grid-cols-4 gap-4" data-name="product card grid">
+    <div class="grid grid-cols-4 gap-4 relative z-10" data-name="product card grid">
       <article class="border border-[#e0e0e0] bg-white p-6 flex flex-col justify-between h-[260px] hover:border-[#0f62fe] transition-colors cursor-pointer group">
         <div>
           <h3 style="font-size: 1.2rem;" class="font-light text-[#161616] leading-snug mb-3">Web Development</h3>
